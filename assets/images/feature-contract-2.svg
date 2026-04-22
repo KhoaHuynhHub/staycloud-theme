@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/><stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <filter id="sh" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0369a1" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <!-- App window -->
+  <rect x="20" y="16" width="600" height="368" rx="14" fill="white" filter="url(#sh)"/>
+  <!-- Sidebar -->
+  <rect x="20" y="16" width="46" height="368" rx="14" fill="#0f172a"/>
+  <rect x="33" y="56" width="20" height="20" rx="5" fill="#0ea5e9"/>
+  <rect x="33" y="84" width="20" height="20" rx="5" fill="rgba(255,255,255,0.12)"/>
+  <rect x="33" y="112" width="20" height="20" rx="5" fill="rgba(255,255,255,0.12)"/>
+  <rect x="33" y="140" width="20" height="20" rx="5" fill="rgba(255,255,255,0.12)"/>
+  <rect x="33" y="168" width="20" height="20" rx="5" fill="rgba(255,255,255,0.12)"/>
+  <!-- Header -->
+  <rect x="66" y="16" width="554" height="44" fill="white"/>
+  <line x1="66" y1="60" x2="620" y2="60" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="82" y="42" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1e293b">Quản lý Hợp đồng</text>
+  <circle cx="598" cy="38" r="12" fill="#f1f5f9"/>
+  <circle cx="574" cy="38" r="12" fill="#dbeafe"/>
+  <!-- Content bg -->
+  <rect x="66" y="60" width="554" height="324" fill="#f8fafc"/>
+  <!-- Stats cards -->
+  <rect x="80" y="72" width="116" height="56" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="92" y="90" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">Tổng hợp đồng</text>
+  <text x="92" y="116" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1e293b">48</text>
+  <rect x="204" y="72" width="116" height="56" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="216" y="90" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">Đang hiệu lực</text>
+  <text x="216" y="116" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#10b981">38</text>
+  <rect x="328" y="72" width="116" height="56" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="340" y="90" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">Sắp hết hạn</text>
+  <text x="340" y="116" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#f59e0b">7</text>
+  <rect x="452" y="72" width="116" height="56" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="464" y="90" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">Đã hết hạn</text>
+  <text x="464" y="116" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#ef4444">3</text>
+  <!-- Table -->
+  <rect x="80" y="140" width="496" height="224" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Table header -->
+  <rect x="80" y="140" width="496" height="30" rx="8" fill="#f0f9ff"/>
+  <rect x="80" y="158" width="496" height="12" fill="#f0f9ff"/>
+  <text x="96" y="160" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#0369a1">Phòng</text>
+  <text x="150" y="160" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#0369a1">Người thuê</text>
+  <text x="280" y="160" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#0369a1">Từ ngày</text>
+  <text x="360" y="160" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#0369a1">Đến ngày</text>
+  <text x="456" y="160" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#0369a1">Trạng thái</text>
+  <!-- Row 1 -->
+  <line x1="80" y1="170" x2="576" y2="170" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="96" y="188" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#1e293b">P.101</text>
+  <text x="150" y="188" font-family="system-ui,sans-serif" font-size="12" fill="#334155">Nguyễn Văn An</text>
+  <text x="280" y="188" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">01/01/2024</text>
+  <text x="360" y="188" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">31/12/2024</text>
+  <rect x="452" y="179" width="68" height="18" rx="9" fill="#dcfce7"/>
+  <text x="464" y="192" font-family="system-ui,sans-serif" font-size="10" fill="#16a34a">Hiệu lực</text>
+  <!-- Row 2 expiring -->
+  <line x1="80" y1="204" x2="576" y2="204" stroke="#f1f5f9" stroke-width="1"/>
+  <rect x="80" y="204" width="496" height="38" fill="#fffbeb"/>
+  <text x="96" y="226" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#1e293b">P.203</text>
+  <text x="150" y="226" font-family="system-ui,sans-serif" font-size="12" fill="#334155">Trần Thị Bình</text>
+  <text x="280" y="226" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">15/02/2024</text>
+  <text x="360" y="226" font-family="system-ui,sans-serif" font-size="11" fill="#f59e0b">15/02/2025</text>
+  <rect x="448" y="217" width="82" height="18" rx="9" fill="#fef3c7"/>
+  <text x="456" y="230" font-family="system-ui,sans-serif" font-size="10" fill="#d97706">Sắp hết hạn</text>
+  <!-- Row 3 expired -->
+  <line x1="80" y1="242" x2="576" y2="242" stroke="#f1f5f9" stroke-width="1"/>
+  <rect x="80" y="242" width="496" height="38" fill="#fff5f5"/>
+  <text x="96" y="264" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#1e293b">P.305</text>
+  <text x="150" y="264" font-family="system-ui,sans-serif" font-size="12" fill="#334155">Lê Minh Châu</text>
+  <text x="280" y="264" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">01/03/2023</text>
+  <text x="360" y="264" font-family="system-ui,sans-serif" font-size="11" fill="#ef4444">01/03/2024</text>
+  <rect x="452" y="253" width="68" height="18" rx="9" fill="#fee2e2"/>
+  <text x="462" y="266" font-family="system-ui,sans-serif" font-size="10" fill="#dc2626">Hết hạn</text>
+  <!-- Row 4 -->
+  <line x1="80" y1="280" x2="576" y2="280" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="96" y="302" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#1e293b">P.102</text>
+  <text x="150" y="302" font-family="system-ui,sans-serif" font-size="12" fill="#334155">Phạm Thị Dung</text>
+  <text x="280" y="302" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">10/05/2024</text>
+  <text x="360" y="302" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">10/05/2025</text>
+  <rect x="452" y="293" width="68" height="18" rx="9" fill="#dcfce7"/>
+  <text x="464" y="306" font-family="system-ui,sans-serif" font-size="10" fill="#16a34a">Hiệu lực</text>
+  <!-- Row 5 -->
+  <line x1="80" y1="318" x2="576" y2="318" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="96" y="340" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#1e293b">P.204</text>
+  <text x="150" y="340" font-family="system-ui,sans-serif" font-size="12" fill="#334155">Vũ Quốc Hùng</text>
+  <text x="280" y="340" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">20/06/2024</text>
+  <text x="360" y="340" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">20/06/2025</text>
+  <rect x="452" y="331" width="68" height="18" rx="9" fill="#dcfce7"/>
+  <text x="464" y="344" font-family="system-ui,sans-serif" font-size="10" fill="#16a34a">Hiệu lực</text>
+  <!-- Footer -->
+  <line x1="80" y1="356" x2="576" y2="356" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="96" y="374" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Hiển thị 5 / 48 hợp đồng</text>
+  <rect x="534" y="360" width="14" height="8" rx="2" fill="#0ea5e9"/>
+  <rect x="552" y="360" width="14" height="8" rx="2" fill="#e2e8f0"/>
+</svg>
